@@ -1,4 +1,4 @@
-# For Mochi
+# For Merrisa
 
 One file, `index.html`. No build step. The only dependency is three.js, loaded from cdnjs.
 
